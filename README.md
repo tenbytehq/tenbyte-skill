@@ -117,7 +117,7 @@ skills/tenbyte/
 ## Installation
 
 ```bash
-npx skills add tenbyte/tenbyte-skill
+npx skills add tenbytehq/tenbyte-skill
 ```
 
 This will install the Tenbyte skill into your AI coding assistant.
