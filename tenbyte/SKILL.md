@@ -144,7 +144,7 @@ curl -X POST https://api.tenbytecloud.com/v1/user-resource/vm \
 | File | Description |
 |------|-------------|
 | [reference/vidinfra/vidinfra-overview.md](reference/vidinfra/vidinfra-overview.md) | Vidinfra concepts: libraries, videos, transcoding, and delivery |
-| [reference/vidinfra/vidinfra-authentication.md](reference/vidinfra/vidinfra-authentication.md) | Bearer token auth for Vidinfra endpoints |
+| [reference/vidinfra/vidinfra-authentication.md](reference/vidinfra/vidinfra-authentication.md) | API key and Bearer token auth for Vidinfra endpoints |
 | [reference/vidinfra/vidinfra-libraries.md](reference/vidinfra/vidinfra-libraries.md) | Library CRUD, metrics, region/usage_type configuration |
 | [reference/vidinfra/vidinfra-folders.md](reference/vidinfra/vidinfra-folders.md) | Folder management, bulk move, and delete within libraries |
 | [reference/vidinfra/vidinfra-videos.md](reference/vidinfra/vidinfra-videos.md) | Video CRUD, search, pull, bulk move, custom ID lookup, timelines |

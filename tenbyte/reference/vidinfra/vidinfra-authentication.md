@@ -1,6 +1,6 @@
 # Vidinfra Authentication
 
-All Tenbyte Vidinfra API requests must be authenticated. The primary method is an API key sent in the request header. A Bearer JWT is also accepted as an alternative. Requests without valid credentials return `401 Unauthorized`.
+All Tenbyte Vidinfra API requests must be authenticated. The primary method is an API key sent in the request header, matching the CDN `X-API-Key` pattern. A Bearer JWT is also accepted as an alternative. Requests without valid credentials return `401 Unauthorized`.
 
 ---
 
